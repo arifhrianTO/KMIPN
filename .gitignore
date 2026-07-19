@@ -1,0 +1,98 @@
+# ==============================================================================
+# BACKEND (Laravel)
+# ==============================================================================
+backend/*.log
+backend/.DS_Store
+backend/.env
+backend/.env.backup
+backend/.env.production
+backend/.phpactor.json
+backend/.phpunit.result.cache
+backend/.codex/
+backend/.cursor/
+backend/.idea/
+backend/.nova/
+backend/.phpunit.cache/
+backend/.vscode/
+backend/.zed/
+backend/auth.json
+backend/node_modules/
+backend/public/build/
+backend/public/fonts-manifest.dev.json
+backend/public/hot
+backend/public/storage
+backend/storage/*.key
+backend/storage/pail/
+backend/vendor/
+backend/_ide_helper.php
+backend/Homestead.json
+backend/Homestead.yaml
+backend/Thumbs.db
+
+# Laravel Specific (Subfolders)
+backend/bootstrap/cache/*
+!backend/bootstrap/cache/.gitignore
+backend/storage/app/public/*
+!backend/storage/app/public/.gitignore
+backend/storage/app/*
+!backend/storage/app/.gitignore
+backend/storage/framework/cache/*
+!backend/storage/framework/cache/.gitignore
+backend/storage/framework/sessions/*
+!backend/storage/framework/sessions/.gitignore
+backend/storage/framework/testing/*
+!backend/storage/framework/testing/.gitignore
+backend/storage/framework/views/*
+!backend/storage/framework/views/.gitignore
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
+backend/database/database.sqlite
+
+# ==============================================================================
+# MOBILE (Flutter)
+# ==============================================================================
+# Miscellaneous
+mobile/*.class
+mobile/*.log
+mobile/*.pyc
+mobile/*.swp
+mobile/.DS_Store
+mobile/.atom/
+mobile/.build/
+mobile/.buildlog/
+mobile/.history
+mobile/.svn/
+mobile/.swiftpm/
+mobile/migrate_working_dir/
+
+# IntelliJ related
+mobile/*.iml
+mobile/*.ipr
+mobile/*.iws
+mobile/.idea/
+
+# Flutter/Dart/Pub related
+mobile/**/doc/api/
+mobile/**/ios/Flutter/.last_build_id
+mobile/.dart_tool/
+mobile/.flutter-plugins-dependencies
+mobile/.pub-cache/
+mobile/.pub/
+mobile/build/
+mobile/coverage/
+
+# Symbolication related
+mobile/app.*.symbols
+
+# Obfuscation related
+mobile/app.*.map.json
+
+# Android Studio will place build artifacts here
+mobile/android/app/debug/
+mobile/android/app/profile/
+mobile/android/app/release/
+
+# Windows/macOS/Linux build ignores
+mobile/windows/flutter/ephemeral/
+mobile/macos/Flutter/ephemeral/
+mobile/linux/flutter/ephemeral/
